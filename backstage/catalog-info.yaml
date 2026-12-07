@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: azure-aks-golden-path
+  description: Standardized AKS microservice onboarding template with RBAC, Quotas, and Kyverno guardrails
+  annotations:
+    github.com/project-slug: raveeshanagh0820/azure-idp-golden-paths
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - azure
+    - aks
+    - terraform
+    - helm
+    - golden-path
+spec:
+  type: service-template
+  lifecycle: production
+  owner: platform-engineering
