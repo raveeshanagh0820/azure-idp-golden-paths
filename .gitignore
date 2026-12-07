@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+
+# Helm & K8s
+*.tgz
+.kube/
+
+# Secrets & Env
+.env
+.env.*
+*.pem
+*.key
