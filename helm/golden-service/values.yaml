@@ -1,0 +1,19 @@
+replicaCount: 2
+image:
+  repository: acrprod.azurecr.io/golden-service
+  pullPolicy: IfNotPresent
+  tag: "1.0.0"
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 10
+  targetCPUUtilizationPercentage: 75
